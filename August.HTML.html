@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitación de Cumpleaños - Augusto</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background-image: url('https://tse1.mm.bing.net/th/id/OIP.wutWlQsFEMqrAlekqWSoggHaEK?rs=1&pid=ImgDetMain&o=7&rm=3');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: brightness(0.8);
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #ffcc00;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    p {
+      font-size: 1.3em;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    .botones {
+      margin-top: 20px;
+    }
+
+    button {
+      background-color: #ff3366;
+      border: none;
+      color: white;
+      padding: 15px 25px;
+      margin: 10px;
+      border-radius: 12px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      box-shadow: 2px 2px 10px black;
+    }
+
+    button:hover {
+      background-color: #ff6699;
+    }
+
+    .seccion {
+      display: none;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .volver {
+      background-color: #00ccff;
+    }
+  </style>
+</head>
+<body>
+  <div id="principal">
+    <h1>🎉 ¡Te invito a mi cumple #10 Augusto! 🎉</h1>
+
+    <div class="botones">
+      <button onclick="mostrar('hora')">🕒 Ver hora</button>
+      <button onclick="mostrar('lugar')">📍 Ver lugar</button>
+      <button onclick="mostrar('juegos')">🎁 Ver juegos y sorpresas</button>
+    </div>
+  </div>
+
+  <div id="hora" class="seccion" style="background-image: url('https://static1.colliderimages.com/wordpress/wp-content/uploads/2023/04/five-nights-at-freddys-the-movie.jpg');">
+    <h1>🕒 ¡Nos vemos de 13:00 hrs a 16:00 hrs!</h1>
+    <button class="volver" onclick="volver()">⬅ Volver</button>
+  </div>
+
+  <div id="lugar" class="seccion" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.wutWlQsFEMqrAlekqWSoggHaEK?rs=1&pid=ImgDetMain&o=7&rm=3');">
+    <h1>📍 ¡Será en mi casa!</h1>
+    <p>Calle 17 x 24 y 26. ¡No faltes!</p>
+    <button class="volver" onclick="volver()">⬅ Volver</button>
+  </div>
+
+  <div id="juegos" class="seccion" style="background-image: url('https://static1.colliderimages.com/wordpress/wp-content/uploads/2023/04/five-nights-at-freddys-the-movie.jpg');">
+    <h1>🎮 ¡Habrá juegos y sorpresas!</h1>
+    <p>Prepárate para una fiesta llena de diversión y miedo estilo FNAF 😱🎉</p>
+    <button class="volver" onclick="volver()">⬅ Volver</button>
+  </div>
+
+  <script>
+    function mostrar(id) {
+      document.getElementById('principal').style.display = 'none';
+      document.getElementById(id).style.display = 'flex';
+    }
+
+    function volver() {
+      document.querySelectorAll('.seccion').forEach(sec => sec.style.display = 'none');
+      document.getElementById('principal').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
+
